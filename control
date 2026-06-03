@@ -1,0 +1,8 @@
+Package: backend-api
+Version: 1.0
+Section: web
+Priority: optional
+Architecture: amd64
+Maintainer: Danek <danek@example.com>
+Description: Backend API (Go) for cache-layer test app
+ Serves GET /user?id=N from PostgreSQL on port 8080.
